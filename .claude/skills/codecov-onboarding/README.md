@@ -17,7 +17,6 @@ through the entire process.
 | **codecov-config** | Routes you to the correct Codecov instance based on where your repo is hosted |
 | **c-cpp-coverage** | Generates coverage for C/C++ projects (gcov/lcov pipeline, workarounds for autotools/CMake/Meson) |
 | **coverport-integration** | Integrates e2e test coverage via coverport for containerized Go/Python/Node.js apps (Tekton pipelines or GitHub Actions via podman) |
-| **refresh-codecov-sheet** | Tracks org-wide Codecov rollout progress — refreshes PR statuses in a Google Sheet tracker |
 
 **You don't need all of them** — install what's relevant:
 - **Everyone** needs `codecov-onboarding` + `codecov-config`
@@ -25,7 +24,6 @@ through the entire process.
 - **Quick config-only rollout** — use `add-codecov-yml` to add `.codecov.yml` and open a PR without full CI onboarding
 - **C/C++ projects** also need `c-cpp-coverage`
 - **E2E coverage** (containerized apps with Tekton or GitHub Actions) also needs `coverport-integration`
-- **Rollout tracking** — use `refresh-codecov-sheet` to bulk-check PR statuses across an org
 
 ## What the Skills Handle
 
