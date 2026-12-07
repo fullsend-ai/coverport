@@ -6,7 +6,6 @@ graph TD
 
     AA -->|Just add .codecov.yml config| AB[add-codecov-yml]
     AA -->|Full CI onboarding| B{How many repos?}
-    AA -->|Track rollout progress| AC[refresh-codecov-sheet]
 
     B -->|Multiple repos — audit CSV available| C[codecov-setup\nAutomated bulk onboarding — no Q&A]
     B -->|Single repo — automated, no Q&A| D[codecov-setup\nAutomated single-repo onboarding — no Q&A]
