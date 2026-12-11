@@ -22,7 +22,7 @@ description: >-
 
 | Check | Trigger | Required |
 |-------|---------|----------|
-| CLI Tests (Go 1.24) | All PRs | Yes |
+| CLI Tests (Go 1.27) | All PRs | Yes |
 | Instrumentation Tests (Go matrix) | All PRs | Yes |
 | Lint (golangci-lint + go build) | All PRs | Yes |
 | AGENTS.md line limit | All PRs | Yes |

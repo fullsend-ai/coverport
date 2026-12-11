@@ -1,6 +1,6 @@
 module github.com/konflux-ci/coverport/cli
 
-go 1.24.0
+go 1.27.4
 
 require (
 	github.com/opencontainers/image-spec v1.1.1
