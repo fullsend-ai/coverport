@@ -24,7 +24,7 @@ cd test/e2e && COVERPORT_BIN=../../cli/coverport go test -v -timeout 25m ./...
 
 ## Conventions
 
-- Go 1.24, modules at `github.com/konflux-ci/coverport/cli`
+- Go 1.27, modules at `github.com/konflux-ci/coverport/cli`
 - Instrumentation servers: zero external deps (stdlib or single lib), expose `/coverage` on port 53700
 - CLI subcommands: `collect`, `discover`, `process` — all accept `--verbose` flag
 - Container images built via Konflux Tekton pipelines on push to `main`

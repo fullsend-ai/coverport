@@ -8,10 +8,10 @@ results as OCI artifacts.
 
 ## Stack
 
-- **CLI**: Go 1.24, Cobra, client-go (k8s), oras-go (OCI)
+- **CLI**: Go 1.27, Cobra, client-go (k8s), oras-go (OCI)
 - **Instrumentation**: Go 1.21+ (stdlib), Python 3 (coverage.py), Node.js (V8 inspector)
 - **CI**: GitHub Actions (unit tests/lint + Kind e2e), Konflux Tekton (container builds)
-- **Container base**: UBI9 minimal + Go 1.24, oras 1.2.0, cosign 2.4.1
+- **Container base**: UBI9 minimal + Go 1.27, oras 1.2.0, cosign 2.4.1
 - **Coverage**: Codecov (OIDC upload)
 
 ## Code Layout
@@ -109,7 +109,7 @@ cd cli && make docker-build
 
 ## Pitfalls
 
-- `golangci-lint` runs in CI via `golangci-lint-action@v9` (v2.12). Both `cli/` and
+- `golangci-lint` runs in CI via `golangci-lint-action@v9` (v2.16.0). Both `cli/` and
   `instrumentation/go/` have `.golangci.yml` configs.
 - `QUICKSTART.md` references `URL_COLLECTION.md` and `MANIFEST_WORKFLOW.md` which don't exist
   in the repo — these are aspirational docs.
