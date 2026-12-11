@@ -35,7 +35,7 @@ description: >-
   `internal` branch (pushes and merge requests). It does not run on GitHub pull requests, so a
   GitHub PR does not produce a container build; check the GitLab merge request instead.
 - **Codecov** uses OIDC — no token needed, but `id-token: write` permission must be present.
-- **golangci-lint** runs in CI via `golangci-lint-action@v9` with v2.12, using per-module `.golangci.yml` configs.
+- **golangci-lint** runs in CI via `golangci-lint-action@v9` with v2.16.0, using per-module `.golangci.yml` configs.
 - **PR images expire after 5 days** — built with tag `on-pr-{revision}` in RedHat user workloads.
 
 ## PR Description Guidelines

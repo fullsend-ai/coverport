@@ -109,7 +109,7 @@ cd cli && make docker-build
 
 ## Pitfalls
 
-- `golangci-lint` runs in CI via `golangci-lint-action@v9` (v2.12). Both `cli/` and
+- `golangci-lint` runs in CI via `golangci-lint-action@v9` (v2.16.0). Both `cli/` and
   `instrumentation/go/` have `.golangci.yml` configs.
 - `QUICKSTART.md` references `URL_COLLECTION.md` and `MANIFEST_WORKFLOW.md` which don't exist
   in the repo — these are aspirational docs.
