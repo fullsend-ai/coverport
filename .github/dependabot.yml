@@ -50,3 +50,9 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 3
+    ignore:
+      # The Go toolchain must move together with go.mod and the runtime tarball
+      # in cli/Dockerfile. Dependabot only sees the FROM tag, so a standalone
+      # bump would leave the runtime download behind; update both pins in one
+      # coordinated change instead.
+      - dependency-name: "registry.access.redhat.com/ubi9/go-toolset"
