@@ -1,8 +1,12 @@
 # CODEOWNERS
 # See: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+# Roles are defined in https://github.com/fullsend-ai/fullsend/blob/main/LADDER.md
 # Reviewers for this repository: @msu8, @lipka28, and @psturc.
 
 # Default — the coverport reviewers.
+#
+# @fullsend-ai/writers has write access, but is intentionally not a code owner
+# so its members are not requested on every pull request.
 * @msu8 @lipka28 @psturc
 
 # Agent restraints — the same reviewers approve agent configuration and workflows.
