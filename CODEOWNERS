@@ -2,17 +2,18 @@
 # See: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 # Roles are defined in https://github.com/fullsend-ai/fullsend/blob/main/LADDER.md
 # Reviewers for this repository: @msu8, @lipka28, and @psturc.
+# @fullsend-ai/maintainers is also a code owner as a fallback.
 
-# Default — the coverport reviewers.
+# Default — the coverport reviewers, with org maintainers as fallback.
 #
 # @fullsend-ai/writers has write access, but is intentionally not a code owner
 # so its members are not requested on every pull request.
-* @msu8 @lipka28 @psturc
+* @msu8 @lipka28 @psturc @fullsend-ai/maintainers
 
-# Agent restraints — the same reviewers approve agent configuration and workflows.
-/AGENTS.md @msu8 @lipka28 @psturc
-/CLAUDE.md @msu8 @lipka28 @psturc
-/.github/workflows/ @msu8 @lipka28 @psturc
+# Agent restraints — reviewers and maintainers approve agent configuration and workflows.
+/AGENTS.md @msu8 @lipka28 @psturc @fullsend-ai/maintainers
+/CLAUDE.md @msu8 @lipka28 @psturc @fullsend-ai/maintainers
+/.github/workflows/ @msu8 @lipka28 @psturc @fullsend-ai/maintainers
 
 # Only org maintainers approve changes to the code owners. GitHub reads the first
 # CODEOWNERS file it finds in .github/, the root, then docs/, so all three
