@@ -246,9 +246,9 @@ AI: I'll use the coverport-integration skill. Since your e2e tests
 You: The app runs locally via docker compose.
 
 AI: I'll use the --url pattern. The workflow will:
-    1. Start your instrumented app (port 53700 exposed)
+    1. Start your instrumented app on port 53700 (legacy Go instrumentation uses 9095)
     2. Run your e2e tests
-    3. Use `podman run coverport-cli collect --url http://localhost:53700`
+    3. Use `podman run coverport-cli collect --url http://localhost:53700` (or `:9095` for legacy Go instrumentation)
     4. Use `podman run coverport-cli process` to upload to Codecov
     ...
 ```
