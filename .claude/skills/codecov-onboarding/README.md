@@ -5,7 +5,7 @@ code coverage data. Once installed, your AI coding assistant will
 automatically recognize coverage-related requests and guide you
 through the entire process.
 
-**Skills location:** https://github.com/konflux-ci/coverport/blob/main/.claude/skills
+**Skills location:** https://github.com/fullsend-ai/coverport/blob/main/.claude/skills
 
 ## What the Skills Do
 
@@ -16,8 +16,7 @@ through the entire process.
 | **add-codecov-yml** | Quick-path: just adds a `.codecov.yml` config file to a repo and opens a PR (no CI setup) |
 | **codecov-config** | Routes you to the correct Codecov instance based on where your repo is hosted |
 | **c-cpp-coverage** | Generates coverage for C/C++ projects (gcov/lcov pipeline, workarounds for autotools/CMake/Meson) |
-| **coverport-integration** | Integrates e2e test coverage via coverport for containerized Go/Python/Node.js apps (Tekton pipelines or GitHub Actions via podman) |
-| **refresh-codecov-sheet** | Tracks org-wide Codecov rollout progress — refreshes PR statuses in a Google Sheet tracker |
+| **coverport-integration** | Integrates e2e test coverage via coverport for containerized Go/Python/Node.js/Rust apps (Tekton pipelines or GitHub Actions via podman) |
 
 **You don't need all of them** — install what's relevant:
 - **Everyone** needs `codecov-onboarding` + `codecov-config`
@@ -25,7 +24,6 @@ through the entire process.
 - **Quick config-only rollout** — use `add-codecov-yml` to add `.codecov.yml` and open a PR without full CI onboarding
 - **C/C++ projects** also need `c-cpp-coverage`
 - **E2E coverage** (containerized apps with Tekton or GitHub Actions) also needs `coverport-integration`
-- **Rollout tracking** — use `refresh-codecov-sheet` to bulk-check PR statuses across an org
 
 ## What the Skills Handle
 
@@ -72,30 +70,25 @@ Run this to install all skills:
 mkdir -p ~/.claude/skills/{codecov-onboarding,codecov-config}
 
 curl -o ~/.claude/skills/codecov-onboarding/SKILL.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/codecov-onboarding/SKILL.md
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/codecov-onboarding/SKILL.md
 
 curl -o ~/.claude/skills/codecov-config/CONFIG.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/codecov-config/CONFIG.md
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/codecov-config/CONFIG.md
 
 # C/C++ projects — also install this:
 mkdir -p ~/.claude/skills/c-cpp-coverage
 curl -o ~/.claude/skills/c-cpp-coverage/SKILL.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/c-cpp-coverage/SKILL.md
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/c-cpp-coverage/SKILL.md
 
 # E2E coverage (coverport) — also install this:
 mkdir -p ~/.claude/skills/coverport-integration
 curl -o ~/.claude/skills/coverport-integration/SKILL.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/coverport-integration/SKILL.md
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/coverport-integration/SKILL.md
 
 # Quick config-only rollout — adds .codecov.yml and opens a PR:
 mkdir -p ~/.claude/skills/add-codecov-yml
-curl -o ~/.claude/skills/add-codecov-yml/skill.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/add-codecov-yml/skill.md
-
-# Rollout tracking — bulk-refresh PR statuses in a Google Sheet:
-mkdir -p ~/.claude/skills/refresh-codecov-sheet
-curl -o ~/.claude/skills/refresh-codecov-sheet/skill.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/refresh-codecov-sheet/skill.md
+curl -o ~/.claude/skills/add-codecov-yml/SKILL.md \
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/add-codecov-yml/SKILL.md
 ```
 
 #### Verify installation
@@ -134,33 +127,28 @@ Choose global (all projects) or per-project installation:
 
 ```bash
 # Core skills
-mkdir -p ~/.cursor/skills-cursor/{codecov-onboarding,codecov-config}
+mkdir -p ~/.cursor/skills/{codecov-onboarding,codecov-config}
 
-curl -o ~/.cursor/skills-cursor/codecov-onboarding/SKILL.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/codecov-onboarding/SKILL.md
+curl -o ~/.cursor/skills/codecov-onboarding/SKILL.md \
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/codecov-onboarding/SKILL.md
 
-curl -o ~/.cursor/skills-cursor/codecov-config/CONFIG.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/codecov-config/CONFIG.md
+curl -o ~/.cursor/skills/codecov-config/CONFIG.md \
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/codecov-config/CONFIG.md
 
 # C/C++ projects — also install this:
-mkdir -p ~/.cursor/skills-cursor/c-cpp-coverage
-curl -o ~/.cursor/skills-cursor/c-cpp-coverage/SKILL.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/c-cpp-coverage/SKILL.md
+mkdir -p ~/.cursor/skills/c-cpp-coverage
+curl -o ~/.cursor/skills/c-cpp-coverage/SKILL.md \
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/c-cpp-coverage/SKILL.md
 
 # E2E coverage (coverport) — also install this:
-mkdir -p ~/.cursor/skills-cursor/coverport-integration
-curl -o ~/.cursor/skills-cursor/coverport-integration/SKILL.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/coverport-integration/SKILL.md
+mkdir -p ~/.cursor/skills/coverport-integration
+curl -o ~/.cursor/skills/coverport-integration/SKILL.md \
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/coverport-integration/SKILL.md
 
 # Quick config-only rollout:
-mkdir -p ~/.cursor/skills-cursor/add-codecov-yml
-curl -o ~/.cursor/skills-cursor/add-codecov-yml/skill.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/add-codecov-yml/skill.md
-
-# Rollout tracking:
-mkdir -p ~/.cursor/skills-cursor/refresh-codecov-sheet
-curl -o ~/.cursor/skills-cursor/refresh-codecov-sheet/skill.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/refresh-codecov-sheet/skill.md
+mkdir -p ~/.cursor/skills/add-codecov-yml
+curl -o ~/.cursor/skills/add-codecov-yml/SKILL.md \
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/add-codecov-yml/SKILL.md
 ```
 
 **Per-project installation:**
@@ -168,13 +156,14 @@ curl -o ~/.cursor/skills-cursor/refresh-codecov-sheet/skill.md \
 ```bash
 cd /path/to/your/project
 
-mkdir -p .cursor/rules
-curl -o .cursor/rules/codecov-onboarding.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/codecov-onboarding/SKILL.md
-curl -o .cursor/rules/codecov-config.md \
-  https://raw.githubusercontent.com/konflux-ci/coverport/main/.claude/skills/codecov-config/CONFIG.md
+mkdir -p .cursor/skills/codecov-onboarding .cursor/skills/codecov-config
+curl -o .cursor/skills/codecov-onboarding/SKILL.md \
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/codecov-onboarding/SKILL.md
+curl -o .cursor/skills/codecov-config/CONFIG.md \
+  https://raw.githubusercontent.com/fullsend-ai/coverport/main/.claude/skills/codecov-config/CONFIG.md
 
-# Add c-cpp-coverage.md and/or coverport-integration.md as needed
+# Add .cursor/skills/c-cpp-coverage/SKILL.md and/or
+# .cursor/skills/coverport-integration/SKILL.md the same way as needed
 ```
 
 #### Usage
@@ -257,9 +246,9 @@ AI: I'll use the coverport-integration skill. Since your e2e tests
 You: The app runs locally via docker compose.
 
 AI: I'll use the --url pattern. The workflow will:
-    1. Start your instrumented app (port 9095 exposed)
+    1. Start your instrumented app (port 53700 exposed)
     2. Run your e2e tests
-    3. Use `podman run coverport-cli collect --url http://localhost:9095`
+    3. Use `podman run coverport-cli collect --url http://localhost:53700`
     4. Use `podman run coverport-cli process` to upload to Codecov
     ...
 ```
