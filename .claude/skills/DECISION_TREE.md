@@ -6,7 +6,6 @@ graph TD
 
     AA -->|Just add .codecov.yml config| AB[add-codecov-yml]
     AA -->|Full CI onboarding| B{How many repos?}
-    AA -->|Track rollout progress| AC[refresh-codecov-sheet]
 
     B -->|Multiple repos — audit CSV available| C[codecov-setup\nAutomated bulk onboarding — no Q&A]
     B -->|Single repo — automated, no Q&A| D[codecov-setup\nAutomated single-repo onboarding — no Q&A]
@@ -32,8 +31,8 @@ graph TD
     O -->|Tekton / Konflux| P[Tekton pipeline tasks]
     O -->|GitHub Actions| Q{Collection pattern?}
 
-    Q -->|App in Kubernetes| R[Pattern A: port-forward to pod:9095]
-    Q -->|App running locally| S[Pattern B: --url localhost:9095]
+    Q -->|App in Kubernetes| R[Pattern A: port-forward to pod:53700\n(legacy Go instrumentation: 9095)]
+    Q -->|App running locally| S[Pattern B: --url localhost:53700\n(legacy Go instrumentation: 9095)]
     Q -->|Test runner output| T[Pattern C: client-side]
 
     N --> U{Where is the repo?}

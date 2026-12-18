@@ -11,7 +11,7 @@ Add `coverage-server` as an optional dependency behind a feature flag:
 coverage = ["dep:coverage-server"]
 
 [dependencies]
-coverage-server = { git = "https://github.com/konflux-ci/coverport.git", subdirectory = "instrumentation/rust", optional = true }
+coverage-server = { git = "https://github.com/fullsend-ai/coverport.git", subdirectory = "instrumentation/rust", optional = true }
 ```
 
 ## Usage

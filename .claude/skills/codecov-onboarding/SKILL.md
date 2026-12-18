@@ -1057,14 +1057,12 @@ After integration, provide these verification steps:
 - **`add-codecov-yml`** — Quick-path: just adds a `.codecov.yml` config
   file and opens a PR. Use for org-wide rollouts or when CI already
   uploads coverage and you only need the config.
-- **`refresh-codecov-sheet`** — Tracks org-wide Codecov rollout progress
-  by bulk-checking PR statuses and updating a Google Sheet tracker.
 - **`codecov-config/CONFIG.md`** — Codecov instance routing table (which
   repo location maps to which Codecov instance). Read this first.
 - **`c-cpp-coverage`** — Detailed C/C++ coverage generation with gcov/lcov.
   Use when a C/C++ project is detected.
 - **`coverport-integration`** — E2E test coverage for containerized apps
-  using coverport. Use for Go/Python/Node.js apps with Tekton pipelines
+  using coverport. Use for Go/Python/Node.js/Rust apps with Tekton pipelines
   or GitHub Actions (coverport CLI container via podman).
 
 ## Reference Documentation

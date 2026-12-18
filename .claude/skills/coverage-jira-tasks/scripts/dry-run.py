@@ -473,7 +473,7 @@ labels: "{labels}"
 
 Most code changes can be automated using the **codecov-onboarding** AI skill:
 
-**Quick Start:** https://github.com/konflux-ci/coverport/blob/main/.claude/skills/codecov-onboarding/README.md
+**Quick Start:** https://github.com/fullsend-ai/coverport/blob/main/.claude/skills/codecov-onboarding/README.md
 """
     return content
 
@@ -520,7 +520,7 @@ Onboard [{f['repo']}]({f['repo_url']}){f['stars_line']} to code coverage trackin
 
 Most code changes can be automated using the **codecov-onboarding** AI skill:
 
-**Quick Start:** https://github.com/konflux-ci/coverport/blob/main/.claude/skills/codecov-onboarding/README.md
+**Quick Start:** https://github.com/fullsend-ai/coverport/blob/main/.claude/skills/codecov-onboarding/README.md
 """
     return parent_priority, content
 

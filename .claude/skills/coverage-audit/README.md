@@ -107,4 +107,4 @@ The **gap** number is the primary onboarding opportunity — repos with tests bu
 |-------|---------|
 | **coverage-jira-tasks** | Generate Jira tasks from the audit CSV |
 | **codecov-onboarding** | Engineers use this to implement the actual onboarding |
-| **coverport-integration** | E2e coverage for containerized Go/Python/Node.js apps |
+| **coverport-integration** | E2e coverage for containerized Go/Python/Node.js/Rust apps |
