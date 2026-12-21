@@ -46,7 +46,7 @@ jobs:
         uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
           use_oidc: true
-          flags: unit-tests
+          flags: cli-tests
           files: cli/coverage.out
           fail_ci_if_error: false
 
@@ -76,7 +76,7 @@ jobs:
         uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
           use_oidc: true
-          flags: unit-tests
+          flags: instrumentation-tests
           files: instrumentation/go/coverage.out
           fail_ci_if_error: false
 
